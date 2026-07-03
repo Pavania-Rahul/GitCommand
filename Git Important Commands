@@ -1,0 +1,51 @@
+| Command                                            | Purpose                                      | Example                                                             |
+| -------------------------------------------------- | -------------------------------------------- | ------------------------------------------------------------------- |
+| `git --version`                                    | Check installed Git version                  | `git --version`                                                     |
+| `git config --global user.name "Rahul"`            | Set Git username                             | `git config --global user.name "Rahul"`                             |
+| `git config --global user.email "rahul@gmail.com"` | Set Git email                                | `git config --global user.email "rahul@gmail.com"`                  |
+| `git config --list`                                | View Git configuration                       | `git config --list`                                                 |
+| `git init`                                         | Initialize a new Git repository              | `git init`                                                          |
+| `git clone <repository-url>`                       | Download an existing repository              | `git clone https://github.com/user/project.git`                     |
+| `git status`                                       | Show repository status                       | `git status`                                                        |
+| `git add fileName`                                 | Stage a specific file                        | `git add LoginPage.java`                                            |
+| `git add .`                                        | Stage all changes                            | `git add .`                                                         |
+| `git commit -m "message"`                          | Save staged changes                          | `git commit -m "Added Login Feature"`                               |
+| `git push`                                         | Push commits to the remote repository        | `git push`                                                          |
+| `git push -u origin main`                          | First push to the main branch                | `git push -u origin main`                                           |
+| `git pull`                                         | Download and merge remote changes            | `git pull`                                                          |
+| `git fetch`                                        | Download remote changes without merging      | `git fetch`                                                         |
+| `git branch`                                       | List all local branches                      | `git branch`                                                        |
+| `git branch feature/login`                         | Create a new branch                          | `git branch feature/login`                                          |
+| `git switch feature/login`                         | Switch to an existing branch                 | `git switch feature/login`                                          |
+| `git switch -c feature/login`                      | Create and switch to a new branch            | `git switch -c feature/login`                                       |
+| `git checkout feature/login`                       | Switch branch (older command)                | `git checkout feature/login`                                        |
+| `git checkout -b feature/login`                    | Create and switch branch (older command)     | `git checkout -b feature/login`                                     |
+| `git merge feature/login`                          | Merge a branch into the current branch       | `git merge feature/login`                                           |
+| `git branch -d feature/login`                      | Delete a branch                              | `git branch -d feature/login`                                       |
+| `git branch -D feature/login`                      | Force delete a branch                        | `git branch -D feature/login`                                       |
+| `git log`                                          | Show complete commit history                 | `git log`                                                           |
+| `git log --oneline`                                | Show commit history in one line              | `git log --oneline`                                                 |
+| `git show`                                         | Show details of the latest commit            | `git show`                                                          |
+| `git diff`                                         | Show changes before committing               | `git diff`                                                          |
+| `git restore fileName`                             | Discard local changes in a file              | `git restore LoginPage.java`                                        |
+| `git restore --staged fileName`                    | Remove a file from the staging area          | `git restore --staged LoginPage.java`                               |
+| `git stash`                                        | Temporarily save uncommitted changes         | `git stash`                                                         |
+| `git stash list`                                   | Show all stashed changes                     | `git stash list`                                                    |
+| `git stash pop`                                    | Restore the latest stash                     | `git stash pop`                                                     |
+| `git reset --soft HEAD~1`                          | Undo the last commit but keep changes        | `git reset --soft HEAD~1`                                           |
+| `git reset --hard HEAD~1`                          | Undo the last commit and discard changes     | `git reset --hard HEAD~1`                                           |
+| `git revert <commit-id>`                           | Safely undo a commit by creating a new one   | `git revert a1b2c3d`                                                |
+| `git rm fileName`                                  | Remove a file from Git                       | `git rm Test.java`                                                  |
+| `git mv Old.java New.java`                         | Rename or move a file                        | `git mv Old.java New.java`                                          |
+| `git clean -n`                                     | Preview untracked files that will be removed | `git clean -n`                                                      |
+| `git clean -f`                                     | Remove untracked files                       | `git clean -f`                                                      |
+| `git remote -v`                                    | Show connected remote repositories           | `git remote -v`                                                     |
+| `git remote add origin <url>`                      | Connect to a remote repository               | `git remote add origin https://github.com/user/project.git`         |
+| `git remote remove origin`                         | Remove the remote repository                 | `git remote remove origin`                                          |
+| `git remote set-url origin <url>`                  | Change the remote repository URL             | `git remote set-url origin https://github.com/user/new-project.git` |
+| `git branch -vv`                                   | Show the tracking branch                     | `git branch -vv`                                                    |
+| `git branch --show-current`                        | Show the current branch name                 | `git branch --show-current`                                         |
+| `git tag`                                          | List all tags                                | `git tag`                                                           |
+| `git tag v1.0`                                     | Create a new tag                             | `git tag v1.0`                                                      |
+| `git push origin v1.0`                             | Push a tag to the remote repository          | `git push origin v1.0`                                              |
+| `git cherry-pick <commit-id>`                      | Copy a specific commit to the current branch | `git cherry-pick a1b2c3d`                                           |
